@@ -1,0 +1,17 @@
+เครดิตและลิขสิทธิ์ / Credits and copyright
+
+- ภาพถ่ายเครื่องมือ: ภาพ Topward 3303D, DPS5005, มิเตอร์เข็ม YX-360TRD และมิเตอร์ดิจิทัล PM18C ถ่ายโดยผู้ริเริ่มและมอบหมายให้จัดทำโปรแกรมนี้ มีการตัดพื้นหลังและตกแต่งภาพเพื่อใช้ในการจำลอง
+- ภาพวาดและกราฟิกอื่น: แหล่งจ่ายสวิตชิ่ง กล่องโหลด วัตต์มิเตอร์ สายไฟ กราฟ ไอคอน และตัวเลขบนจอทุกเครื่อง วาดขึ้นใหม่สำหรับโปรแกรมนี้
+- โปรแกรม: เขียนโดยใช้ Claude (AI ของ Anthropic) ช่วยพัฒนาตามข้อกำหนดของผู้ริเริ่ม
+- ฟอนต์: IBM Plex Sans Thai © 2017 IBM Corp. ใช้ภายใต้ SIL Open Font License 1.1 ข้อความเต็มอยู่ในไฟล์ FONT-LICENSE.txt
+- ข้อมูลจำเพาะ: อ้างอิงตัวเลขจากคู่มือของผู้ผลิต ไม่ได้นำเนื้อหาหรือภาพจากคู่มือมาเผยแพร่
+- เครื่องหมายการค้า: Topward, Joy-IT, Peakmeter, Sunwa และโลโก้ที่เห็นในภาพ เป็นของเจ้าของแต่ละราย ปรากฏเพื่อระบุรุ่นเครื่องมือเท่านั้น ผู้ผลิตไม่ได้จัดทำ สนับสนุน หรือรับรองโปรแกรมนี้
+- เวอร์ชัน Windows: ใช้ Electron (MIT License) และ Chromium ซึ่งมีไฟล์สัญญาอนุญาตติดตั้งมาพร้อมโปรแกรม
+
+- Instrument photos: the Topward 3303D, DPS5005, YX-360TRD analog meter and PM18C digital meter were photographed by the person who initiated and commissioned this program. Backgrounds were removed and the images were edited for use in the simulation.
+- Other drawings and graphics: The switching supply, load boxes, wattmeters, leads, charts, icons and all display digits were drawn anew for this program.
+- Program: written with the help of Claude (AI by Anthropic) to the initiator’s specifications.
+- Font: IBM Plex Sans Thai © 2017 IBM Corp., used under the SIL Open Font License 1.1. The full text is in FONT-LICENSE.txt.
+- Specifications: figures are quoted from the manufacturers’ manuals. No text or images from the manuals are distributed.
+- Trademarks: Topward, Joy-IT, Peakmeter and Sunwa, and the logos visible in the photos, belong to their owners and appear only to identify the instrument models. The manufacturers did not make, sponsor or endorse this program.
+- Windows version: uses Electron (MIT License) and Chromium. Their license files are installed with the program.
